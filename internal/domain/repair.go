@@ -178,6 +178,7 @@ func (r *RepairOrder) Reopen(now time.Time) error {
 	case RepairRejected:
 		r.Status = RepairReopened
 		r.CompletedAt = nil
+		r.Photos = nil
 		return nil
 	default:
 		return fmt.Errorf("can only reopen a rejected repair, current status %s", r.Status)
