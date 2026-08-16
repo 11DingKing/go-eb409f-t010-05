@@ -1,0 +1,5 @@
+.git
+*.md
+*.test
+esd
+*_test.go
